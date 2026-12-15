@@ -14,11 +14,9 @@ Servern och klienterna behöver inte vara kraftfulla, så minska resurserna och
 kör dem i headless:
 
 ```bash
-for vm in corpit-nfs-server corpit-nfs-client1 corpit-nfs-client2; do
   VBoxManage modifyvm "<vm>" --memory 1024 --cpus 1 --vram 16
   VBoxManage modifyvm "<vm>" --graphicscontroller vmsvga --accelerate3d off
   VBoxManage startvm  "<vm>" --type headless
-done
 ```
 Ge varje VM ett host-only-nätkort (VirtualBox > Nätverk > Adapter 2 > *Host-only*) så att de når varandra och hostmaskinen.
 

@@ -1,13 +1,5 @@
 # Uppgift 1 - NFS-server och Linuxklienter
 
-**Upplägg**
-
-| VM            | Roll   | IP (host-only) |
-| ------------- | ------ | -------------- |
-| `nfs-server`  | server | 192.168.56.10  |
-| `nfs-client1` | klient | 192.168.56.11  |
-| `nfs-client2` | klient | 192.168.56.12  |
-
 Delad mapp på servern: `/srv/nfs/shared`. Monteras på klienterna i `/mnt/corpit`.
 
 ## 1. Skapa VM:arna i VirtualBox

@@ -1,6 +1,6 @@
 # Uppgift 1 - NFS-server och Linuxklienter
 
-Delad mapp på servern: `/srv/nfs/shared`. Monteras på klienterna i `/mnt/corpit`.
+Delad mapp på servern: `/srv/nfs/shared`. Monteras på klienterna i `/mnt/nfs/share`.
 
 ## 1. Skapa VM:arna i VirtualBox
 
@@ -34,6 +34,9 @@ sudo chown $USER:$USER /srv/nfs/share
 sudo vim /etc/exports
 # add this to the exports file 
 /srv/nfs/share <clients_ip>/24(rw,sync,no_subtree_check)
+# Then
+sudo exportfs -ra
+sudo exportfs -v
 ```
 Öppna brandväggen för NFS:
 

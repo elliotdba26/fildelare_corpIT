@@ -1,6 +1,6 @@
 # Uppgift 1 - NFS-server och Linuxklienter
 
-Delad mapp på servern: `/srv/nfs/shared`. Monteras på klienterna i `/mnt/nfs/share`.
+Delad mapp på servern: `/srv/nfs/share`. Monteras på klienterna i `/mnt/nfs/share`.
 
 ## 1. Skapa VM:arna i VirtualBox
 

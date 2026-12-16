@@ -7,9 +7,9 @@
 | `nfs-client2` | klient | 192.168.56.12 |
 
 ## 1. Vagrantfile
-Kopiera `Vagrantfile` från repot
+Klona repot
 ```bash
-curl -O https://raw.githubusercontent.com/elliotdba26/fildelare_corpIT/main/Vagrantfile
+git clone https://github.com/elliotdba26/fildelare_corpIT.git
 ```
 
 ## 2. Starta maskinerna

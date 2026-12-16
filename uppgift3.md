@@ -1,4 +1,4 @@
-# Uppgift 3 - Ansible (BONUS)
+# Uppgift 3 - Ansible (Bonus)
 
 Ansible kan inte styra andra maskiner från Windows, så vi kör det i WSL (Debian).
 
@@ -41,15 +41,18 @@ vagrant up
 
 ## 4. Kopiera SSH-nycklarna (i Debian)
 
-Gå till repot.
+Gå till repot i Git Bash och starta Debian därifrån:
 
 ```bash
-cd /Users/<user>/fildelare_corpIT
+cd ~/Documents/github/fildelare_corpIT # Eller vart den sparades.
+wsl -d Debian
 ```
 
 Vagrants nycklar ligger på Windows-disken. Kopiera dem till `~/.ssh` och lås dem:
 
 ```bash
+mkdir -p ~/.ssh
+
 cp .vagrant/machines/nfs-server/virtualbox/private_key ~/.ssh/nfs-server_key
 cp .vagrant/machines/nfs-client1/virtualbox/private_key ~/.ssh/nfs-client1_key
 cp .vagrant/machines/nfs-client2/virtualbox/private_key ~/.ssh/nfs-client2_key

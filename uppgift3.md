@@ -85,3 +85,11 @@ vagrant ssh nfs-client2 -c "ls -l /mnt/nfs_shared"
 ```
 
 Alla tre filerna ska synas på alla tre maskiner.
+
+## Stäng av WSL
+
+När du är klar, stäng av WSL så att `vmmem` släpper minnet (Git Bash eller CMD):
+
+```bash
+wsl --shutdown
+```

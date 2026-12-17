@@ -88,7 +88,7 @@ Alla tre filerna ska synas på alla tre maskiner.
 
 ## Stäng av WSL
 
-När du är klar, stäng av WSL så att `vmmem` släpper minnet (Git Bash eller CMD):
+När du är klar, stäng av WSL så att `vmmem` använder inte resurser (Git Bash eller CMD):
 
 ```bash
 wsl --shutdown

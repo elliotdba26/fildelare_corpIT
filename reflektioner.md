@@ -1,5 +1,5 @@
 #### 1. Ansible funkar inte på Windows, så får använda WSL
-#### 2. WSL krånglade när jag laddade ner med en repo från början.
+#### 2. WSL krånglade när jag laddade ner med en distro från början.
 #### 3. Använder Debian i WSL istället för Linux Oracle för det drar mindre resurser och är lika stabilt.
 #### 4. Gruppen `nfsshare` måste ha samma GID (2000) på alla maskiner, NFS jämför siffror och inte namn.
 #### 5. Vagrants SSH-nycklar ligger på Windows-disken och får för öppna rättigheter i WSL, så de måste kopieras till `~/.ssh` och få `chmod 600`.

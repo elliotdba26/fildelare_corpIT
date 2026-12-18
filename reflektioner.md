@@ -6,3 +6,4 @@
 #### 6. Samba gav "Access Denied" för att `vagrant` inte var med i `nfsshare`. Playbooken hade inte körts på de nya VM:arna.
 #### 7. Windows såg inte filer från klienterna förrän jag skapade något från Windows. Löstes med `oplocks = no`, eftersom mappen delas med både NFS och Samba.
 #### 8. VirtualBox gav "Access denied" när jag flyttade VM:arna till en annan disk, det var rättigheterna på mappen.
+#### 9. Efter inspelningen märkte jag att några slides hade stavfel och inte var uppdaterade, t.ex. "Fyra risker" fast tabellen bara hade tre rader.
